@@ -1,0 +1,23 @@
+{
+  "name": "it3040-assignment1",
+  "version": "1.0.0",
+  "description": "Automated testing for Swift Translator - Singlish to Sinhala",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "test:single": "playwright test --grep",
+    "test:positive": "playwright test --grep=\"TC_P\"",
+    "test:negative": "playwright test --grep=\"TC_N\"",
+    "test:ui-only": "playwright test --grep=\"TC_UI\""
+  },
+  "keywords": ["playwright", "testing", "singlish", "sinhala", "automation"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}

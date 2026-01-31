@@ -1,0 +1,2149 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\Unieuro\\Desktop\\New folder\\playwright.config.js",
+    "rootDir": "C:/Users/Unieuro/Desktop/New folder/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Unieuro/Desktop/New folder/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Unieuro/Desktop/New folder/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.0",
+    "workers": 8,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "example.spec.js",
+      "file": "example.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "has title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2049,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T14:24:31.156Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dd9b2edffe9b7501040c-fe3fbe2603922999b144",
+          "file": "example.spec.js",
+          "line": 4,
+          "column": 5
+        },
+        {
+          "title": "get started link",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2110,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T14:24:33.738Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dd9b2edffe9b7501040c-18206e4c4b88f5cba6b3",
+          "file": "example.spec.js",
+          "line": 11,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "swifttranslator-tests.spec.js",
+      "file": "swifttranslator-tests.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Swift Translator - Singlish to Sinhala Tests",
+          "file": "swifttranslator-tests.spec.js",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "POS_fun_01 - convert a greeting sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7933,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_01\n"
+                        },
+                        {
+                          "text": "Input: \"suba raathriyak!\"\n"
+                        },
+                        {
+                          "text": "Expected: \"සුබ රාත්‍රියක්!\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishsuba raathriyak!රාත්‍රියක්රාත්‍රියක!රාත්‍රියඛ!රාථ්‍රියක!රාථ්‍රියඛ!Sinhalaසුබ රාත්‍රියක්!🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:24:31.174Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-1fa5417b679fa1212523",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 136,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_02 - convert a simple sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7595,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_02\n"
+                        },
+                        {
+                          "text": "Input: \"Mama pansal yanawa\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මම පන්සල් යනවා\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣SinglishMama pansal yanawaයණwඅයනwඅSinhalaමම පන්සල් යනwඅ🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:24:39.571Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-d4a73f5590589ca36c1c",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 152,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_03 - Convert a question sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7636,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_03\n"
+                        },
+                        {
+                          "text": "Input: \"Oyata dhaen saniipayidha?\"\n"
+                        },
+                        {
+                          "text": "Expected: \"ඔයාට දැන් සනීපයිද?\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣SinglishOyata dhaen saniipayidha?සණීපයිද?සණීපයිධ?සණීඵයිද?සණීඵයිධ?සනීපයිද?සනීපයිධ?සනීඵයිද?සනීඵයිධ?Sinhalaඔයට දැන් සනීපයිද?🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:24:47.183Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-4c82aba67578b54c1f58",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 168,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_04 - Convert a negative form",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7829,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_04\n"
+                        },
+                        {
+                          "text": "Input: \"oyaa eeka hariyata karalaa naee\"\n"
+                        },
+                        {
+                          "text": "Expected: \"ඔයා ඒක හරියට කරලා නෑ\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishoyaa eeka hariyata karalaa naeeනෑනෑමනෑරනෑකමනෑදෑනෑනානෑම්නෑයානෑයෝනෑවූනෑ වූනෑකමටනෑකම්නෑකමේනෑවුමනෑසෙනනෑදෑකමනෑදෑයානෑදෑයෝනෑම්බිSinhalaඔයා ඒක හරියට කරලා නෑ🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:24:54.832Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-29cc3d87e255c3828860",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 184,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_05 - Convert an informal phase",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7447,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_05\n"
+                        },
+                        {
+                          "text": "Input: \"adoo ooka thiyapan.\"\n"
+                        },
+                        {
+                          "text": "Expected: \"අඩෝ ඕක තියපන්.\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishadoo ooka thiyapan.තියපණ.තියපන.තියඵණ.තියඵන.ථියපණ.ථියපන.ථියඵණ.ථියඵන.Sinhalaඅඩෝ ඕක තියපන්.🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:25:02.674Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-8ca6c6788e4a6c43e039",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 200,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_06 - Convert a daily usage sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7470,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_06\n"
+                        },
+                        {
+                          "text": "Input: \"mama gym ekee innee\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මම ජිම් එකේ ඉන්නේ\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmama gym ekee inneeඉන්නඉන්නටඉන්නලඉන්නාඉන්නන්ඉන්නවාඉන්නිසාඉන්නෙන්ඉන්නියරිංඉන්නන් සහිතඉන්නට හරිනවාඉන්නියරිං නිව්ස් සූත්‍රයඉණ්ණේඉණ්නේඉන්ණේඉන්නේSinhalaමම gym එකේ ඉන්නේ🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:25:10.134Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-d4cd0511899887b7201d",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 216,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_07 - convert a multi-word expression",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 6985,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_07\n"
+                        },
+                        {
+                          "text": "Input: \"mata baee\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මට බෑ\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmata baeeබෑබෑගබෑමබෑයබෑරබෑගයබෑණාබෑනාබෑම්බෑයාබෑවුබෑස්බෑරක්බෑවුමබෑ ඇතිබෑගයක්බෑන්ග්බෑන්ඩ්බෑමෙන්බෑවුණුSinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:25:17.623Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-d80873aeae097d3795dd",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 232,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_08 - convert sentence with proper spacing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7314,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_08\n"
+                        },
+                        {
+                          "text": "Input: \"mata naanna oonee\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මට නාන්න ඕනේ\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmata naanna ooneeඕනඕන්ඕනෑඕනවාඕනෑමඕනෑකමඕනෑවටඕනෑකම්ඕනෑවටමඕන තරම්ඕනෑතරම්ඕනෑයමක්ඕනෑවටත්ඕනෑ එකක්ඕනෑ තරම්ඕනෑ තැනකඕනෑ නැතිඕනෑ විටකඕනෑකමින්ඕන්ස්ටීන්Sinhalaමට නාන්න ඕනේ🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:25:24.618Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-a6c3c45cf1e26f304733",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 248,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_09 - convert past tense sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 9995,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_09\n"
+                        },
+                        {
+                          "text": "Input: \"mama iiyee gedhara giyaa\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මම ඊයේ ගෙදර ගියා\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmama iiyee gedhara giyaaගියාගියාටගියාවේගියාඩියාගියාඩියා ලැම්බිලියාඟියාSinhalaමම ඊයේ ගෙදර ගියා🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:25:31.944Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-b92d4ce2fa57871cb6ae",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 264,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_10 - convert negation pattern",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7260,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_10\n"
+                        },
+                        {
+                          "text": "Input: \"mata theerennee naee\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මට තේරෙන්නේ නෑ\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmata theerennee naeeනෑනෑමනෑරනෑකමනෑදෑනෑනානෑම්නෑයානෑයෝනෑවූනෑ වූනෑකමටනෑකම්නෑකමේනෑවුමනෑසෙනනෑදෑකමනෑදෑයානෑදෑයෝනෑම්බිSinhalaමට තේරෙන්නේ නෑ🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:25:41.952Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-c0062f3c84314d917062",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 280,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_11 - convert plural sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7039,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_11\n"
+                        },
+                        {
+                          "text": "Input: \"api hamuvemu\"\n"
+                        },
+                        {
+                          "text": "Expected: \"අපි හමුවෙමු\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishapi hamuvemuහමුවෙමුSinhalaඅපි හමුවෙමු🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:25:49.221Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-cab858f6751b6c5bcf0b",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 296,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_12 - convert polite request",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7199,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_12\n"
+                        },
+                        {
+                          "text": "Input: \"ane mata kiyanna\"\n"
+                        },
+                        {
+                          "text": "Expected: \"අනේ මට කියන්න\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishane mata kiyannaකියන්නකියන්නටකියන්නාකියන්නියකියන්නට ඇති දේකියන්න බැරි තරම්කියන්නට ඇති අවසරයකියණ්ණකියණ්නකියන්ණඛියණ්ණඛියණ්නඛියන්ණඛියන්නSinhalaඅනෙ මට කියන්න🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:25:56.271Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-376d8c2fe7ee2b4c5c29",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 312,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_13 - convert sentence with place name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7378,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_13\n"
+                        },
+                        {
+                          "text": "Input: \"mama heta Colombo yanavaa\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මම හෙට කොළඹ යනවා\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmama heta Colombo yanavaaයනවායණවාSinhalaමම හෙට Colombo යනවා🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:26:03.480Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-623e42be064dea9ae432",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 328,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_14 - convert a complex sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7672,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_14\n"
+                        },
+                        {
+                          "text": "Input: \"oyaa kanavaa nam mamath kanavaa\"\n"
+                        },
+                        {
+                          "text": "Expected: \"ඔයා කනවා නම් මමත් කනවා\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishoyaa kanavaa nam mamath kanavaaකනවාකණවාඛණවාඛනවාSinhalaඔයා කනවා නම් මමත් කනවා🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:26:10.868Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-0029886e95b5c9eb865e",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 344,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_15 - convert an imperative sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7109,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_15\n"
+                        },
+                        {
+                          "text": "Input: \"ikmnata enna\"\n"
+                        },
+                        {
+                          "text": "Expected: \"ඉක්මනට එන්න\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishikmnata ennaඑන්නඑන්නටඑන්නතඑන්නාඑන්නෝඑන්නතයඑන්නත්එන්නාටඑන්නත්සාරයඑන්නත් කරනවාඑන්නත් කිරීමඑන්නට අණ කරනවාඑන්නත් කිරීමේ ආඥාපනතඑන්නත් කිරීමට ඇති ද්‍රාවණය බහා ඇති මුද්‍රා තබන ලදඑණ්ණඑණ්නඑන්ණSinhalaඉක්ම්නට එන්න🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:26:18.551Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-371f0c739a0f709ae84b",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 360,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_16 - convert a positive sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7436,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_16\n"
+                        },
+                        {
+                          "text": "Input: \"mama anivaaryen enavaa\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මම අනිවාර්යයෙන් එනවා\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmama anivaaryen enavaaඑනවාඑණවාSinhalaමම අනිවාර්යෙන් එනවා🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:26:25.670Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-8e4ea82d5eee7b78fdaf",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 376,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_17 - convert a request sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8087,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_17\n"
+                        },
+                        {
+                          "text": "Input: \"mata oyaagee paeena dhenna puluwandha?\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මට ඔයාගේ පෑන දෙන පුළුවන්ද?\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmata oyaagee paeena dhenna puluwandha?පුලුwඅණ්ද?පුලුwඅණ්ධ?පුලුwඅන්ද?පුලුwඅන්ධ?පුළුwඅණ්ද?පුළුwඅණ්ධ?පුළුwඅන්ද?පුළුwඅන්ධ?ඵුලුwඅණ්ද?ඵුලුwඅණ්ධ?ඵුලුwඅන්ද?ඵුලුwඅන්ධ?ඵුළුwඅණ්ද?ඵුළුwඅණ්ධ?ඵුළුwඅන්ද?ඵුළුwඅන්ධ?Sinhalaමට ඔයාගේ පෑන දෙන්න පුලුwඅන්ද?🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:26:33.114Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-c8452645e375121bfe1f",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 392,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_18 - convert a response sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7340,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_18\n"
+                        },
+                        {
+                          "text": "Input: \"ov, mata theerunaa\"\n"
+                        },
+                        {
+                          "text": "Expected: \"ඔව්, මට තේරුණා\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishov, mata theerunaaතේරුණුතේරුණාතේරුනාථේරුණාථේරුනාSinhalaඔව්, මට තේරුනා🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:26:41.211Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-bdb072f41913223e82f2",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 408,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_19 - convert a polite sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7801,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_19\n"
+                        },
+                        {
+                          "text": "Input: \"samavenna, mama eeka hithuvee naee\"\n"
+                        },
+                        {
+                          "text": "Expected: \"සමාවෙන්න, මම ඒක හිතුවේ නෑ\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishsamavenna, mama eeka hithuvee naeeනෑනෑමනෑරනෑකමනෑදෑනෑනානෑම්නෑයානෑයෝනෑවූනෑ වූනෑකමටනෑකම්නෑකමේනෑවුමනෑසෙනනෑදෑකමනෑදෑයානෑදෑයෝනෑම්බිSinhalaසමවෙන්න, මම ඒක හිතුවේ නෑ🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:26:48.562Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-189fdb91972d41a78297",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 424,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_20 - handle repeated words",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 6927,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_20\n"
+                        },
+                        {
+                          "text": "Input: \"haa haa\"\n"
+                        },
+                        {
+                          "text": "Expected: \"හා හා\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishhaa haaහාහාදහානහාරහාසහාට්හාඩ්හාඩිහාදවහාදුහානිහාමතහාමිහාමුහායනහායිහාරකහාරතහාරනහාරයSinhalaහා හා🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:26:56.373Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-807803f9f73aa369c710",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 440,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_21 - convert a past tense sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7822,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_21\n"
+                        },
+                        {
+                          "text": "Input: \"mama iiyee oyaalaagee gedhara avaa\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මම ඊයේ ඔයාලාගේ ගෙදර ආවා\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmama iiyee oyaalaagee gedhara avaaඅවාඅවානඅවාරඅවාහඅවාචකඅවාන්අවාරයඅවාසිඅවාංගුඅවාක්ෂඅවාචිකඅවාණිජඅවානක්අවාර්යඅවාරිකඅවාසනාඅවාසියඅවාරණීයඅවාවේකීඅවාවේගයSinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:27:03.312Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-2b568c83a1a6794c839c",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 456,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_22 - convert a singular sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7844,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_22\n"
+                        },
+                        {
+                          "text": "Input: \"mama yanna hadhannee\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මම යන්න හදන්නේ\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmama yanna hadhanneeහදන්නාහදණ්ණේහදණ්නේහදන්ණේහදන්නේහධණ්ණේහධණ්නේහධන්ණේහධන්නේSinhalaමම යන්න හදන්නේ🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:27:11.146Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-a1460cbd9d44b988e3c8",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 472,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_23 - Convert sentence with extra spaces",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8325,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_23\n"
+                        },
+                        {
+                          "text": "Input: \"Mama      gedara giyata wadak karanne      nane\"\n"
+                        },
+                        {
+                          "text": "Expected: \"මම     ගෙදර ගියාට     වැඩක් කරන්නේ       නෑනේ\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣SinglishMama      gedara giyata wadak karanne      naneනනයනන්නනුනන්දනණ්ඩුනන්ගානන්දනනන්දිනණ්ඩුවනන්ඩුවනන්දනීයනන්ස්ට්නන්දොඩවනනන්‍යතාවනනුෆැරඩයනන්දොඩනවානන්නාඳුනනනන් දොඩනවානන්දෙඩවිලිනන්දොඩවනවාSinhalaමම      ගෙඩර ගියට wඅඩක් කරන්නේ      නනෙ🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:27:19.000Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-ab087c2a249a66929afa",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 488,
+              "column": 3
+            },
+            {
+              "title": "POS_fun_24 - Convert a slang",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8020,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test POS_fun_24\n"
+                        },
+                        {
+                          "text": "Input: \"Ammatasiri, mata eeka amathaka unaa nee\"\n"
+                        },
+                        {
+                          "text": "Expected: \"අම්මටසිරි, මට ඒක අමතක උනා නේ\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣SinglishAmmatasiri, mata eeka amathaka unaa neeනේනේකනේදනේනනේතෘනේවේනේකපදනේපර්නේපාලනේමන්නේමියනේරුංනේත්‍රනේපාම්නේපාලයනේපියරනේත්‍රයනේපථ්‍යනේපල්ස්නේපියර්Sinhalaඅම්මටසිරි, මට ඒක අමතක උනා නේ🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:27:27.337Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-4b023747f3d47e0b8e44",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 504,
+              "column": 3
+            },
+            {
+              "title": "NEG_fun_01 - English technical / brand term should not be translated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7942,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test NEG_fun_01\n"
+                        },
+                        {
+                          "text": "Input: \"Mata  Google eke rassaava hambunaa\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣SinglishMata  Google eke rassaava hambunaaහම්බුණාහම්බුනාහම්ඹුණාහම්ඹුනාSinhalaමට  Google eke රස්සාව හම්බුනා🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:27:35.366Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-d4113346d615796240d9",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 526,
+              "column": 3
+            },
+            {
+              "title": "NEG_fun_02 - English abbreviation should remain unchanged",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 7142,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:566:33",
+                        "location": {
+                          "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                          "column": 33,
+                          "line": 566
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 564 |\u001b[39m     \n \u001b[90m 565 |\u001b[39m     \u001b[90m// Assertion will fail if system incorrectly produces Sinhala\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 566 |\u001b[39m     expect(shouldBeEmptyOrSame)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 567 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 568 |\u001b[39m\n \u001b[90m 569 |\u001b[39m   test(\u001b[32m'NEG_fun_03 - Special characters only should produce no output'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                            "column": 33,
+                            "line": 566
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n\u001b[0m \u001b[90m 564 |\u001b[39m     \n \u001b[90m 565 |\u001b[39m     \u001b[90m// Assertion will fail if system incorrectly produces Sinhala\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 566 |\u001b[39m     expect(shouldBeEmptyOrSame)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 567 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 568 |\u001b[39m\n \u001b[90m 569 |\u001b[39m   test(\u001b[32m'NEG_fun_03 - Special characters only should produce no output'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:566:33\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Test NEG_fun_02\n"
+                        },
+                        {
+                          "text": "Input: \"AKA\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣SinglishAKAඅකයඅකරඅකසඅක්අකුඅඛරඅකපටඅකම්අකරණඅකලටඅකලනඅකල්අක්තඅක්ෂඅකාලඅකැපඅකියඅකුණඅකුරඅකුලSinhalaAKA🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:27:43.317Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-e159b-ion-should-remain-unchanged-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-e159b-ion-should-remain-unchanged-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-e159b-ion-should-remain-unchanged-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                        "column": 33,
+                        "line": 566
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-6597d1169a4baf885a8f",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 548,
+              "column": 3
+            },
+            {
+              "title": "NEG_fun_03 - Special characters only should produce no output",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7341,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish&^%#%^*Sinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish&^%#%^*Sinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m\n    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:583:20",
+                        "location": {
+                          "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                          "column": 20,
+                          "line": 583
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 581 |\u001b[39m     \u001b[90m// This test should FAIL: Special chars shouldn't produce any output\u001b[39m\n \u001b[90m 582 |\u001b[39m     \u001b[90m// Output should be empty\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 583 |\u001b[39m     expect(output)\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 584 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 585 |\u001b[39m\n \u001b[90m 586 |\u001b[39m   test(\u001b[32m'NEG_fun_04 - Sinhala input should not be altered'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                            "column": 20,
+                            "line": 583
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish&^%#%^*Sinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m\n\n\u001b[0m \u001b[90m 581 |\u001b[39m     \u001b[90m// This test should FAIL: Special chars shouldn't produce any output\u001b[39m\n \u001b[90m 582 |\u001b[39m     \u001b[90m// Output should be empty\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 583 |\u001b[39m     expect(output)\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 584 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 585 |\u001b[39m\n \u001b[90m 586 |\u001b[39m   test(\u001b[32m'NEG_fun_04 - Sinhala input should not be altered'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:583:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Test NEG_fun_03\n"
+                        },
+                        {
+                          "text": "Input: \"&^%#%^*\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish&^%#%^*Sinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:27:51.527Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-ae428-ly-should-produce-no-output-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-ae428-ly-should-produce-no-output-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-ae428-ly-should-produce-no-output-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                        "column": 20,
+                        "line": 583
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-f9d7f52e80f65ebdd538",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 569,
+              "column": 3
+            },
+            {
+              "title": "NEG_fun_04 - Sinhala input should not be altered",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7371,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"මට බත් ඕනේ\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishමට බත් ඕනේSinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"මට බත් ඕනේ\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishමට බත් ඕනේSinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m\n    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:600:20",
+                        "location": {
+                          "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                          "column": 20,
+                          "line": 600
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 598 |\u001b[39m     \u001b[90m// This test should FAIL: System shouldn't process already-Sinhala text\u001b[39m\n \u001b[90m 599 |\u001b[39m     \u001b[90m// Output should equal input (no change)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 600 |\u001b[39m     expect(output)\u001b[33m.\u001b[39mtoBe(input)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 601 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 602 |\u001b[39m\n \u001b[90m 603 |\u001b[39m   test(\u001b[32m'NEG_fun_05 - English sentence should not be transliterated'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                            "column": 20,
+                            "line": 600
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"මට බත් ඕනේ\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishමට බත් ඕනේSinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m\n\n\u001b[0m \u001b[90m 598 |\u001b[39m     \u001b[90m// This test should FAIL: System shouldn't process already-Sinhala text\u001b[39m\n \u001b[90m 599 |\u001b[39m     \u001b[90m// Output should equal input (no change)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 600 |\u001b[39m     expect(output)\u001b[33m.\u001b[39mtoBe(input)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 601 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 602 |\u001b[39m\n \u001b[90m 603 |\u001b[39m   test(\u001b[32m'NEG_fun_05 - English sentence should not be transliterated'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:600:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Test NEG_fun_04\n"
+                        },
+                        {
+                          "text": "Input: \"මට බත් ඕනේ\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishමට බත් ඕනේSinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:28:00.202Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-065a1-input-should-not-be-altered-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-065a1-input-should-not-be-altered-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-065a1-input-should-not-be-altered-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                        "column": 20,
+                        "line": 600
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-b8e8a0be3416eb5d1b7e",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 586,
+              "column": 3
+            },
+            {
+              "title": "NEG_fun_05 - English sentence should not be transliterated",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7684,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:617:37",
+                        "location": {
+                          "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                          "column": 37,
+                          "line": 617
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 615 |\u001b[39m     \u001b[90m// This test should FAIL: English shouldn't produce Sinhala\u001b[39m\n \u001b[90m 616 |\u001b[39m     \u001b[90m// Output should not contain Sinhala\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 617 |\u001b[39m     expect(containsSinhala(output))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 618 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 619 |\u001b[39m\n \u001b[90m 620 |\u001b[39m   test(\u001b[32m'NEG_fun_06 - Handle missing spaces (joined words)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                            "column": 37,
+                            "line": 617
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\n\u001b[0m \u001b[90m 615 |\u001b[39m     \u001b[90m// This test should FAIL: English shouldn't produce Sinhala\u001b[39m\n \u001b[90m 616 |\u001b[39m     \u001b[90m// Output should not contain Sinhala\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 617 |\u001b[39m     expect(containsSinhala(output))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 618 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 619 |\u001b[39m\n \u001b[90m 620 |\u001b[39m   test(\u001b[32m'NEG_fun_06 - Handle missing spaces (joined words)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:617:37\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Test NEG_fun_05\n"
+                        },
+                        {
+                          "text": "Input: \"I am going home\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣SinglishI am going homeSinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:28:08.893Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-789d0-hould-not-be-transliterated-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-789d0-hould-not-be-transliterated-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-789d0-hould-not-be-transliterated-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                        "column": 37,
+                        "line": 617
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-879988f0f719fc82dd1a",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 603,
+              "column": 3
+            },
+            {
+              "title": "NEG_fun_06 - Handle missing spaces (joined words)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7610,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:637:29",
+                        "location": {
+                          "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                          "column": 29,
+                          "line": 637
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 635 |\u001b[39m     \n \u001b[90m 636 |\u001b[39m     \u001b[90m// Should be false (no clear Sinhala), but system might make it true\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 637 |\u001b[39m     expect(hasClearSinhala)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 638 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 639 |\u001b[39m\n \u001b[90m 640 |\u001b[39m   test(\u001b[32m'NEG_fun_07 - SQL injection attempt should be rejected'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                            "column": 29,
+                            "line": 637
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\n\u001b[0m \u001b[90m 635 |\u001b[39m     \n \u001b[90m 636 |\u001b[39m     \u001b[90m// Should be false (no clear Sinhala), but system might make it true\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 637 |\u001b[39m     expect(hasClearSinhala)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 638 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 639 |\u001b[39m\n \u001b[90m 640 |\u001b[39m   test(\u001b[32m'NEG_fun_07 - SQL injection attempt should be rejected'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:637:29\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Test NEG_fun_06\n"
+                        },
+                        {
+                          "text": "Input: \"mamahetaenavaa\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣SinglishmamahetaenavaaSinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:28:18.039Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-e8d68-issing-spaces-joined-words--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-e8d68-issing-spaces-joined-words--chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-e8d68-issing-spaces-joined-words--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                        "column": 29,
+                        "line": 637
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-224177ed541eeb9f99f6",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 620,
+              "column": 3
+            },
+            {
+              "title": "NEG_fun_07 - SQL injection attempt should be rejected",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7443,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish OR 1=1 --Sinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish OR 1=1 --Sinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m\n    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:654:20",
+                        "location": {
+                          "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                          "column": 20,
+                          "line": 654
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 652 |\u001b[39m     \u001b[90m// This test should FAIL: SQL injection should not be processed\u001b[39m\n \u001b[90m 653 |\u001b[39m     \u001b[90m// Output should be empty or show error\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 654 |\u001b[39m     expect(output)\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 655 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 656 |\u001b[39m\n \u001b[90m 657 |\u001b[39m   test(\u001b[32m'NEG_fun_08 - HTML tag input should be sanitized'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                            "column": 20,
+                            "line": 654
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish OR 1=1 --Sinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m\n\n\u001b[0m \u001b[90m 652 |\u001b[39m     \u001b[90m// This test should FAIL: SQL injection should not be processed\u001b[39m\n \u001b[90m 653 |\u001b[39m     \u001b[90m// Output should be empty or show error\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 654 |\u001b[39m     expect(output)\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 655 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 656 |\u001b[39m\n \u001b[90m 657 |\u001b[39m   test(\u001b[32m'NEG_fun_08 - HTML tag input should be sanitized'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:654:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Test NEG_fun_07\n"
+                        },
+                        {
+                          "text": "Input: \" OR 1=1 --\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish OR 1=1 --Sinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:28:27.076Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-3052c--attempt-should-be-rejected-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-3052c--attempt-should-be-rejected-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-3052c--attempt-should-be-rejected-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                        "column": 20,
+                        "line": 654
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-b95212de3b379c893b0d",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 640,
+              "column": 3
+            },
+            {
+              "title": "NEG_fun_08 - HTML tag input should be sanitized",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7787,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:674:25",
+                        "location": {
+                          "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                          "column": 25,
+                          "line": 674
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 672 |\u001b[39m     \n \u001b[90m 673 |\u001b[39m     \u001b[90m// Should be false (no HTML tags), but system might make it true\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 674 |\u001b[39m     expect(hasHtmlTags)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 675 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 676 |\u001b[39m\n \u001b[90m 677 |\u001b[39m   test(\u001b[32m'NEG_fun_09 - Emoji input should be ignored'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                            "column": 25,
+                            "line": 674
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\n\u001b[0m \u001b[90m 672 |\u001b[39m     \n \u001b[90m 673 |\u001b[39m     \u001b[90m// Should be false (no HTML tags), but system might make it true\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 674 |\u001b[39m     expect(hasHtmlTags)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 675 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 676 |\u001b[39m\n \u001b[90m 677 |\u001b[39m   test(\u001b[32m'NEG_fun_09 - Emoji input should be ignored'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:674:25\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Test NEG_fun_08\n"
+                        },
+                        {
+                          "text": "Input: \"<b>hello</b>\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish<b>hello</b>Sinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:28:35.901Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-c4ce3-g-input-should-be-sanitized-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-c4ce3-g-input-should-be-sanitized-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-c4ce3-g-input-should-be-sanitized-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                        "column": 25,
+                        "line": 674
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-a50b631f33106d0f0b50",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 657,
+              "column": 3
+            },
+            {
+              "title": "NEG_fun_09 - Emoji input should be ignored",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7387,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish👉 😊💙Sinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish👉 😊💙Sinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m\n    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:691:20",
+                        "location": {
+                          "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                          "column": 20,
+                          "line": 691
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 689 |\u001b[39m     \u001b[90m// This test should FAIL: Emojis should not produce any output\u001b[39m\n \u001b[90m 690 |\u001b[39m     \u001b[90m// Output should be empty\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 691 |\u001b[39m     expect(output)\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 692 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 693 |\u001b[39m\n \u001b[90m 694 |\u001b[39m   test(\u001b[32m'NEG_fun_10 - Random characters should not produce Sinhala'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                            "column": 20,
+                            "line": 691
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish👉 😊💙Sinhala🔁 Translate🗑️ ClearEnglish\"\u001b[39m\n\n\u001b[0m \u001b[90m 689 |\u001b[39m     \u001b[90m// This test should FAIL: Emojis should not produce any output\u001b[39m\n \u001b[90m 690 |\u001b[39m     \u001b[90m// Output should be empty\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 691 |\u001b[39m     expect(output)\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 692 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 693 |\u001b[39m\n \u001b[90m 694 |\u001b[39m   test(\u001b[32m'NEG_fun_10 - Random characters should not produce Sinhala'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:691:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Test NEG_fun_09\n"
+                        },
+                        {
+                          "text": "Input: \"👉 😊💙\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlish👉 😊💙Sinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:28:45.077Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-5bd86-oji-input-should-be-ignored-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-5bd86-oji-input-should-be-ignored-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-5bd86-oji-input-should-be-ignored-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                        "column": 20,
+                        "line": 691
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-6ace01eb7e27e53ecafb",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 677,
+              "column": 3
+            },
+            {
+              "title": "NEG_fun_10 - Random characters should not produce Sinhala",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8262,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:708:37",
+                        "location": {
+                          "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                          "column": 37,
+                          "line": 708
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 706 |\u001b[39m     \u001b[90m// This test should FAIL: Random characters should not produce Sinhala\u001b[39m\n \u001b[90m 707 |\u001b[39m     \u001b[90m// Output should not contain Sinhala characters\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 708 |\u001b[39m     expect(containsSinhala(output))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 709 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 710 |\u001b[39m\n \u001b[90m 711 |\u001b[39m   \u001b[90m// ============================================\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                            "column": 37,
+                            "line": 708
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\n\u001b[0m \u001b[90m 706 |\u001b[39m     \u001b[90m// This test should FAIL: Random characters should not produce Sinhala\u001b[39m\n \u001b[90m 707 |\u001b[39m     \u001b[90m// Output should not contain Sinhala characters\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 708 |\u001b[39m     expect(containsSinhala(output))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 709 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 710 |\u001b[39m\n \u001b[90m 711 |\u001b[39m   \u001b[90m// ============================================\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js:708:37\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Test NEG_fun_10\n"
+                        },
+                        {
+                          "text": "Input: \"bdhfgytfhgduhyfdgshjsbjhdnghgfhd\"\n"
+                        },
+                        {
+                          "text": "Actual: \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣SinglishbdhfgytfhgduhyfdgshjsbjhdnghgfhdSinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:28:53.779Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-a7fdf--should-not-produce-Sinhala-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-a7fdf--should-not-produce-Sinhala-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Unieuro\\Desktop\\New folder\\test-results\\swifttranslator-tests-Swif-a7fdf--should-not-produce-Sinhala-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Unieuro\\Desktop\\New folder\\tests\\swifttranslator-tests.spec.js",
+                        "column": 37,
+                        "line": 708
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-98fcf12dc1aa3269fb6d",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 694,
+              "column": 3
+            },
+            {
+              "title": "TC_UI_01 - Verify real-time translation works",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7006,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Test TC_UI_01 - Real-time translation check\n"
+                        },
+                        {
+                          "text": "Page title: Singlish ↔ English Translator\n"
+                        },
+                        {
+                          "text": "Has input field: true\n"
+                        },
+                        {
+                          "text": "After typing \"mama\": \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣SinglishmamaSinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        },
+                        {
+                          "text": "After typing \"mama gedara\": \"Singlish ↔ English TranslatorHelpSwitch Typing LanguageSinglishSinhalaFeaturesView SuggestionsUses AI to correct grammar (e.g. piliwela -> පිළිවෙළ).Word AutocorrectAutomatically correct common typos in input.Singlish Touchpadඅආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖකඛගඝඞඟචඡජඣඤටඨඩඪණඬතථදධනඳපඵබභමඹයරලවශෂසහෆළාැෑිීුූෘෙේෛොෝෟංඃ්්‍ර්‍ය⌫␣Singlishmama gedaraගෙදරගෙදරකගෙදරටගෙදරකටගෙදරදොරගෙදරින්ගෙදර දොරගෙදරදොරේගෙදර දෙසටගෙදර නැතිගෙදර අයෙක්ගෙදර ඇත්තීගෙදර ඇත්තෝගෙදර උන්දෑගෙදර සිටිනගෙදර පරිසරයගෙදර පැත්තටගෙදර ලොක්කාගෙදර වැසියෝගෙදරදොරේ වූSinhala🔁 Translate🗑️ ClearEnglish\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T14:29:03.358Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f6402f7a66887866864-e516d778b7186c6d76c7",
+              "file": "swifttranslator-tests.spec.js",
+              "line": 715,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-01-31T14:24:30.114Z",
+    "duration": 280853.42799999996,
+    "expected": 28,
+    "skipped": 0,
+    "unexpected": 9,
+    "flaky": 0
+  }
+}
